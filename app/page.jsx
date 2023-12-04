@@ -2,11 +2,12 @@
 
 import localFont from "next/font/local"
 import Image from "next/image"
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
 import Lenis from "@studio-freight/lenis"
+import CountdownTimer from "./countdown"
 
 const din = localFont({ src: "./../public/din-alternate-bold.woff2" })
-const circular = localFont({ src: "./../public/circular.woff2" })
+export const circular = localFont({ src: "./../public/circular.woff2" })
 
 export default function Home() {
 	useEffect(() => {
@@ -19,6 +20,10 @@ export default function Home() {
 
 		requestAnimationFrame(raf)
 	}, [])
+
+	const [reservationStatus, setReservationStatus] = useState(null)
+
+	const weddingDate = "2024-02-24T18:00:00"
 
 	return (
 		<main>
@@ -106,25 +111,7 @@ export default function Home() {
 					<Image src="/ma-3.jpg" alt="marcos & arw" width="3456" height="5184" />
 				</div>
 			</section>
-			<section className="h-full justify-center items-center flex relative flex-col pt-56 pb-40">
-				<h2 className="text-xl tracking-wide">CUENTA REGRESIVA PARA LA BODA</h2>
-				<ul className="flex justify-center items-center gap-12 mt-8">
-					<li className="flex flex-col items-center">
-						<span className="text-9xl">3</span>
-						<span className={`text-lg text-center mx-auto`}>meses</span>
-					</li>
-					<span className="text-9xl -mt-8">:</span>
-					<li className="flex flex-col items-center">
-						<span className="text-9xl">12</span>
-						<span className={`text-lg text-center mx-auto`}>días</span>
-					</li>
-					<span className="text-9xl -mt-8">:</span>
-					<li className="flex flex-col items-center">
-						<span className="text-9xl">6</span>
-						<span className={`text-lg text-center mx-auto`}>horas</span>
-					</li>
-				</ul>
-			</section>
+			<CountdownTimer targetDate={weddingDate} />
 			<section className="h-full justify-center items-center flex relative flex-col py-40">
 				<h2 className="text-4xl">Nosotros</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2 mt-8`}>
@@ -172,7 +159,7 @@ export default function Home() {
 						type="submit"
 						className=" rounded-full border py-2 px-6 text-center text-[#374709] hover:bg-[#dcdcd7] border-[#F2F2EF] flex items-center justify-center leading-snug bg-[#F2F2EF] hover:border-[#dcdcd7]"
 					>
-						<span>Enviar</span>
+						Enviar
 					</button>
 				</form>
 			</section>
@@ -184,8 +171,8 @@ export default function Home() {
 					<br />
 					Como ya han leído, no podemos recibir regalos físicos porque nos mudamos de país pero si
 					podemos recibir regalo financiero.
-          <br />
-          Te dejamos las opciones:
+					<br />
+					Te dejamos las opciones:
 				</p>
 				<ul className={`${circular.className} max-w-prose text-center text-lg py-2`}>
 					<li>
@@ -198,6 +185,59 @@ export default function Home() {
 						<b>PayPal:</b> @apentimalle
 					</li>
 				</ul>
+			</section>
+			<section className="h-full justify-center items-center flex relative flex-col pb-40">
+				<h2 className="text-4xl">Reserva la fecha</h2>
+
+				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
+					Queremos invitarte a compartir con nosotros el día más importante de nuestras vidas
+				</p>
+
+				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
+					<strong>Fecha:</strong> 24/02/2024
+					<br />
+					<strong>Hora:</strong> 18:00hrs (Llegar 20 minutos antes)
+					<br />
+					<strong>Lugar de la ceremonia:</strong> A confirmar
+					<br />
+					<strong>Ubicación de la fiesta:</strong> Complejo El Puma
+				</p>
+
+				{reservationStatus && <p style={{ color: "green" }}>{reservationStatus}</p>}
+
+				<form className={`${circular.className} max-w-prose flex flex-col w-full`}>
+					<label htmlFor="nombre">Nombre:</label>
+					<input
+						required
+						type="text"
+						className="bg-transparent w-full border rounded-full placeholder:text-[#F2F2EF] text-[#F2F2EF] relative z-10 focus:outline-none px-4 py-2"
+					/>
+
+					<label className="mt-4" htmlFor="correo">
+						Correo electrónico:
+					</label>
+					<input
+						required
+						type="email"
+						className="bg-transparent w-full border rounded-full placeholder:text-[#F2F2EF] text-[#F2F2EF] relative z-10 focus:outline-none px-4 py-2"
+					/>
+
+					<label className="mt-4" htmlFor="asistencia">
+						Número de asistentes:
+					</label>
+					<input
+						required
+						type="text"
+						className="bg-transparent w-full border rounded-full placeholder:text-[#F2F2EF] text-[#F2F2EF] relative z-10 focus:outline-none px-4 py-2"
+					/>
+
+					<button
+						type="submit"
+						className="rounded-full border py-2 px-6 text-center text-[#374709] hover:bg-[#dcdcd7] border-[#F2F2EF] flex items-center justify-center leading-snug bg-[#F2F2EF] hover:border-[#dcdcd7] mt-8 mx-auto lg:max-w-[300px]"
+					>
+						Confirmar asistencia
+					</button>
+				</form>
 			</section>
 		</main>
 	)
