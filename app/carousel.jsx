@@ -15,6 +15,7 @@ export default function Carousel() {
 						className="max-w-[33.33vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
 					>
 						<Image
+							loading="eager"
 							alt={`marcos & arwen ${index}`}
 							width={3456}
 							height={5184}

@@ -103,13 +103,13 @@ export default function Home() {
 					/>
 				</svg>
 				<div className="aspect-[3/4] absolute w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible -mt-80 -ml-80 -rotate-12 top-1/2 -translate-x-1/2 -translate-y-1/2">
-					<Image src="/ma-1.jpg" alt="marcos & arw" width="3456" height="5184" />
+					<Image loading="eager" src="/ma-1.jpg" alt="marcos & arw" width="3456" height="5184" />
 				</div>
 				<div className="aspect-[3/4] absolute w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-					<Image src="/ma-2.jpg" alt="marcos & arw" width="3456" height="5184" />
+					<Image loading="eager" src="/ma-2.jpg" alt="marcos & arw" width="3456" height="5184" />
 				</div>
 				<div className="aspect-[3/4] absolute w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible mt-80 ml-72 rotate-12 top-1/2 -translate-x-1/2 -translate-y-1/2">
-					<Image src="/ma-3.jpg" priority alt="marcos & arw" width="3456" height="5184" />
+					<Image loading="eager" src="/ma-3.jpg" priority alt="marcos & arw" width="3456" height="5184" />
 				</div>
 			</section>
 			<CountdownTimer targetDate={weddingDate} />
