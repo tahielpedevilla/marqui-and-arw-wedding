@@ -12,11 +12,11 @@ html {
 }
 
 body {
-  background-color: #374709;
-  color: #F2F2EF;
+  background-color: #778768;
+  color: #f3e7c3;
 }
 
-body::-webkit-scrollbar,
-html::-webkit-scrollbar {
+*::-webkit-scrollbar,
+*::-webkit-scrollbar {
   display: none
 }
