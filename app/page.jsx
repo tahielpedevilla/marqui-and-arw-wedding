@@ -179,7 +179,7 @@ export default function Home() {
 					</div>
 				</div>
 				<div className="text-center">
-					<h2 className="text-6xl">Reserva la fecha</h2>
+					<h2 className="text-6xl">Confirma tu lugar</h2>
 
 					<p className={`${circular.className} max-w-prose text-lg py-2`}>
 						Queremos invitarte a compartir con nosotros el día más importante de nuestras vidas.
@@ -199,7 +199,7 @@ export default function Home() {
 							<strong>Entrada:</strong> Bondiola a cerveza <br />
 							<strong>Plato principal:</strong> Pechuga de pollo rellena de jamón y queso con salsa
 							y papás noisette <br />
-							<strong>Bebida:</strong> Vino tinto, vino blanco, gaseosas o agua
+							<strong>Bebida:</strong> Vino, gaseosas o agua
 						</p>
 
 						<h4 className="text-3xl mt-8">Menú infantil</h4>

@@ -16,7 +16,7 @@ export async function POST(request) {
   Nombre: ${name}
   WhatsApp: ${whatsapp}
 
-  Salsa para el plato principal elegida: ${platoPrincipal}
+  Salsa elegida: ${platoPrincipal}
   Bebida seleccionada: ${bebida}
 `
 
@@ -40,7 +40,9 @@ export async function POST(request) {
 
 	try {
 		await sendMailPromise()
-		return NextResponse.json({ message: "Email sent" })
+		return NextResponse.json({
+			message: `¡Gracias por confirmar tu asistencia a nuestra boda! Esperamos con ansias celebrar este día especial con vos.`,
+		})
 	} catch (err) {
 		console.error(err)
 		return NextResponse.json({ error: err }, { status: 500 })
