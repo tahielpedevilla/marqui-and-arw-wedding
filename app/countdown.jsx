@@ -36,28 +36,28 @@ export default function CountdownTimer({ targetDate }) {
 			<h2 className="text-2xl tracking-wide">CUENTA REGRESIVA PARA LA BODA</h2>
 			<ul className="flex justify-center items-center mt-8">
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-9xl proportional-nums w-32">
+					<span suppressHydrationWarning className="text-5xl lg:text-9xl proportional-nums w-10 lg:w-32">
 						{formatTime(timeLeft.days)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>días</span>
 				</li>
-				<span className="text-9xl proportional-nums -mt-8 mx-8">:</span>
+				<span className="text-5xl lg:text-9xl proportional-nums -mt-4 lg:-mt-8 mx-8">:</span>
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-9xl proportional-nums w-32">
+					<span suppressHydrationWarning className="text-5xl lg:text-9xl proportional-nums w-10 lg:w-32">
 						{formatTime(timeLeft.hours)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>horas</span>
 				</li>
-				<span className="text-9xl proportional-nums -mt-8 mx-8">:</span>
+				<span className="text-5xl lg:text-9xl proportional-nums -mt-4 lg:-mt-8 mx-8">:</span>
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-9xl proportional-nums w-32">
+					<span suppressHydrationWarning className="text-5xl lg:text-9xl proportional-nums w-10 lg:w-32">
 						{formatTime(timeLeft.minutes)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>minutos</span>
 				</li>
-				<span className="text-9xl proportional-nums -mt-8 mx-8">:</span>
+				<span className="text-5xl lg:text-9xl proportional-nums -mt-4 lg:-mt-8 mx-8">:</span>
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-9xl proportional-nums w-32">
+					<span suppressHydrationWarning className="text-5xl lg:text-9xl proportional-nums w-10 lg:w-32">
 						{formatTime(timeLeft.seconds)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>segundos</span>

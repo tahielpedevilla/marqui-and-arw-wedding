@@ -1,8 +1,7 @@
-"use client"
-
 import { useForm } from "react-hook-form"
 import { sendEmail } from "@/utils/send-email"
 import { circular } from "./page"
+import { useState } from "react"
 
 export default function ConfirmForm() {
 	const { register, handleSubmit } = useForm()
@@ -11,9 +10,11 @@ export default function ConfirmForm() {
 		sendEmail(data)
 	}
 
+	const [loading, setLoading] = useState(false)
+
 	return (
 		<form
-			className={`${circular.className} max-w-md mt-8 flex flex-col w-full relative z-20`}
+			className={`${circular.className} max-w-lg mt-8 flex flex-col w-full relative z-20`}
 			onSubmit={handleSubmit(onSubmit)}
 		>
 			<label className="text-sm pb-1" htmlFor="nombre">
@@ -42,16 +43,15 @@ export default function ConfirmForm() {
 				htmlFor="cuatroQuesos"
 				className="relative flex flex-col bg-transparent py-3 px-2 rounded-xl cursor-pointer border-[#f3e7c3] border mt-1"
 			>
-				<span className="text-[#f3e7c3] pl-10 leading-tight">
-					Pechuga de pollo rellena de jamón y queso con salsa 4 quesos y papás noisette
-				</span>
+				<span className="text-[#f3e7c3] pl-10 leading-tight">Cuatro quesos</span>
 				<input
 					type="radio"
 					name="platoPrincipal"
 					id="cuatroQuesos"
-					value="Pechuga de pollo rellena de jamón y queso con salsa 4 quesos y papás noisette"
+					value="Cuatro quesos"
 					className="radio-confirm absolute h-0 w-0 accent-none"
 					{...register("platoPrincipal", { required: true })}
+					defaultChecked
 				/>
 				<span
 					aria-hidden="true"
@@ -78,14 +78,12 @@ export default function ConfirmForm() {
 				htmlFor="roquefort"
 				className="relative flex flex-col bg-transparent py-3 px-2 rounded-xl cursor-pointer border-[#f3e7c3] border mt-4"
 			>
-				<span className="text-[#f3e7c3] pl-10 leading-tight">
-					Pechuga de pollo rellena de jamón y queso con salsa roquefort y papas noisette
-				</span>
+				<span className="text-[#f3e7c3] pl-10 leading-tight">Roquefort</span>
 				<input
 					type="radio"
 					name="platoPrincipal"
 					id="roquefort"
-					value="Pechuga de pollo rellena de jamón y queso con salsa roquefort y papas noisette"
+					value="Roquefort"
 					className="radio-confirm absolute h-0 w-0 accent-none"
 					{...register("platoPrincipal", { required: true })}
 				/>
@@ -115,14 +113,15 @@ export default function ConfirmForm() {
 				htmlFor="vino"
 				className="relative flex flex-col bg-transparent py-3 px-2 rounded-xl cursor-pointer border-[#f3e7c3] border mt-1"
 			>
-				<span className="text-[#f3e7c3] pl-10 leading-tight">Vino blanco o Tinto</span>
+				<span className="text-[#f3e7c3] pl-10 leading-tight">Vino</span>
 				<input
 					type="radio"
 					name="bebida"
 					id="vino"
-					value="Vino blanco o Tinto"
+					value="Vino"
 					className="radio-confirm absolute h-0 w-0 accent-none"
 					{...register("bebida", { required: true })}
+					defaultChecked
 				/>
 				<span
 					aria-hidden="true"
@@ -216,8 +215,9 @@ export default function ConfirmForm() {
 			<button
 				type="submit"
 				className="rounded-lg border py-2 px-12 text-center text-[#38343a] hover:bg-[#d9d0b4] border-[#f3e7c3] flex items-center justify-center leading-snug bg-[#f3e7c3] hover:border-[#d9d0b4] transition-colors duration-300 lg:w-fit mt-8 mx-auto"
+				disabled={loading}
 			>
-				Confirmar mí lugar
+				{loading ? "Enviando..." : "Confirmar mi lugar"}
 			</button>
 		</form>
 	)

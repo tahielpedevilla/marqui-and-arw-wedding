@@ -2,7 +2,7 @@
 
 import localFont from "next/font/local"
 import Image from "next/image"
-import { useEffect, useState } from "react"
+import { useEffect } from "react"
 import Lenis from "@studio-freight/lenis"
 import CountdownTimer from "./countdown"
 import Carousel from "./carousel"
@@ -23,8 +23,6 @@ export default function Home() {
 
 		requestAnimationFrame(raf)
 	}, [])
-
-	const [reservationStatus, setReservationStatus] = useState(null)
 
 	const weddingDate = "2024-02-24T18:00:00"
 
@@ -174,26 +172,42 @@ export default function Home() {
 			<section className="h-full justify-center items-center flex relative flex-col py-32">
 				<div className="flex items-center justify-between absolute z-10 w-full top-0 h-full">
 					<div className="aspect-[3/4] w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
-						<Image src="/ma-2.jpg" alt="marcos & arw" width="3456" height="5184" />
+						<Image src="/ma-2.jpg" priority alt="marcos & arw" width="3456" height="5184" />
 					</div>
 					<div className="aspect-[3/4] w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
 						<Image src="/ma-3.jpg" alt="marcos & arw" width="3456" height="5184" />
 					</div>
 				</div>
-				<h2 className="text-6xl">Reserva la fecha</h2>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Queremos invitarte a compartir con nosotros el día más importante de nuestras vidas.
-				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					<strong>Fecha:</strong> 24/02/2024
-					<br />
-					<strong>Hora:</strong> 18:00hrs (Llegar 20 minutos antes)
-					<br />
-					<strong>Lugar de la ceremonia:</strong> A confirmar
-					<br />
-					<strong>Ubicación de la fiesta:</strong> Complejo El Puma
-				</p>
-				{reservationStatus && <p style={{ color: "green" }}>{reservationStatus}</p>}
+				<div className="text-center">
+					<h2 className="text-6xl">Reserva la fecha</h2>
+
+					<p className={`${circular.className} max-w-prose text-lg py-2`}>
+						Queremos invitarte a compartir con nosotros el día más importante de nuestras vidas.
+					</p>
+
+					<p className={`${circular.className} max-w-prose text-lg py-2`}>
+						<strong>Fecha:</strong> 24/02/2024 <br />
+						<strong>Hora:</strong> 18:00hrs (Llegar 20 minutos antes) <br />
+						<strong>Lugar de la ceremonia:</strong> A confirmar <br />
+						<strong>Ubicación de la fiesta:</strong> Complejo El Puma <br />
+					</p>
+
+					<div className="flex flex-col items-center mt-8">
+						<h4 className="text-4xl">Menú</h4>
+
+						<p className={`${circular.className} max-w-prose text-lg py-2`}>
+							<strong>Entrada:</strong> Bondiola a cerveza <br />
+							<strong>Plato principal:</strong> Pechuga de pollo rellena de jamón y queso con salsa
+							y papás noisette <br />
+							<strong>Bebida:</strong> Vino tinto, vino blanco, gaseosas o agua
+						</p>
+
+						<h4 className="text-3xl mt-8">Menú infantil</h4>
+						<p className={`${circular.className} max-w-prose text-lg py-2`}>
+							Milanesas de pollo con papas
+						</p>
+					</div>
+				</div>
 				<ConfirmForm />
 			</section>
 			<section className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32">

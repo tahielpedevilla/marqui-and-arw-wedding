@@ -2,7 +2,7 @@ import { NextResponse } from "next/server"
 import nodemailer from "nodemailer"
 
 export async function POST(request) {
-	const { name, message } = await request.json()
+	const { name, whatsapp, platoPrincipal, bebida } = await request.json()
 
 	const transport = nodemailer.createTransport({
 		service: "gmail",
@@ -12,17 +12,23 @@ export async function POST(request) {
 		},
 	})
 
+	const confirmationMessage = `
+  Nombre: ${name}
+  WhatsApp: ${whatsapp}
+
+  Salsa para el plato principal elegida: ${platoPrincipal}
+  Bebida seleccionada: ${bebida}
+`
+
 	const mailOptions = {
 		from: process.env.MY_EMAIL,
 		to: process.env.MY_EMAIL,
-		subject: `Message from ${name}`,
-		text: message,
+		subject: `${name} confirmó su asistencia a tu boda`,
+		text: confirmationMessage,
 	}
 
 	const sendMailPromise = () =>
-		new Promise() <
-		string >
-		((resolve, reject) => {
+		new Promise((resolve, reject) => {
 			transport.sendMail(mailOptions, function (err) {
 				if (!err) {
 					resolve("Email sent")
@@ -36,6 +42,7 @@ export async function POST(request) {
 		await sendMailPromise()
 		return NextResponse.json({ message: "Email sent" })
 	} catch (err) {
+		console.error(err)
 		return NextResponse.json({ error: err }, { status: 500 })
 	}
 }
