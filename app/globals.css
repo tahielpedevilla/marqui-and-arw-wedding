@@ -20,3 +20,7 @@ body {
 *::-webkit-scrollbar {
   display: none
 }
+
+input.radio-confirm[type="radio"]:checked + span {
+  display: block;
+}
