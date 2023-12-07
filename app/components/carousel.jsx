@@ -56,7 +56,7 @@ function SwiperNavigationPrev() {
 				fill="none"
 				viewBox="0 0 24 24"
 				strokeWidth={1.5}
-				stroke="#778768"
+				stroke="#4F5F41"
 				className="w-6 h-6 lg:w-7 lg:h-7"
 			>
 				<path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
@@ -77,7 +77,7 @@ function SwiperNavigationNext() {
 				fill="none"
 				viewBox="0 0 24 24"
 				strokeWidth={1.5}
-				stroke="#778768"
+				stroke="#4F5F41"
 				className="w-6 h-6 lg:w-7 lg:h-7"
 			>
 				<path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />

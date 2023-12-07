@@ -17,10 +17,10 @@ export default function Navbar() {
 
 		gsap.fromTo(
 			".menu-mobile-li",
-			{ opacity: 0, y: "100%" }, // Added y-axis translation for vertical movement
+			{ opacity: 0, y: "100%" },
 			{
 				opacity: isOpen ? 1 : 0,
-				y: "0", // Animates from 100% to 0, bringing the element up
+				y: "0",
 				stagger: 0.1,
 				duration: 0.8,
 				ease: "power3.out",
