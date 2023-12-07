@@ -3,5 +3,5 @@
 import { ReactLenis } from "@studio-freight/react-lenis"
 
 export default function SmoothScroll({ children }) {
-	return <ReactLenis root options>{children}</ReactLenis>
+	return <ReactLenis root>{children}</ReactLenis>
 }

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useRef, useState } from "react"
 import { circular } from "../page"
 import { useLenis } from "@studio-freight/react-lenis"
 
@@ -6,8 +6,11 @@ const AudioPlayer = () => {
 	const musicRef = useRef(null)
 	const lenis = useLenis()
 
-	const storedChoice = localStorage.getItem("musicChoice")
+	const storedChoice =
+		typeof window !== "undefined" && window.localStorage && localStorage.getItem("musicChoice")
+
 	const initialShowMusicDialog = storedChoice === null
+
 	const [showMusicDialog, setShowMusicDialog] = useState(initialShowMusicDialog)
 	const [isPlaying, setIsPlaying] = useState(false)
 
@@ -30,8 +33,10 @@ const AudioPlayer = () => {
 			musicRef.current.play()
 			setIsPlaying(true)
 		}
-		// Save the choice in local storage
-		localStorage.setItem("musicChoice", JSON.stringify(choice))
+
+		if (typeof window !== "undefined" && window.localStorage) {
+			localStorage.setItem("musicChoice", JSON.stringify(choice))
+		}
 	}
 
 	return (

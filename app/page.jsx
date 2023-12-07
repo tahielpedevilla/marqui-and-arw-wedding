@@ -17,12 +17,17 @@ export default function Home() {
 				className="h-screen justify-center flex-col items-center flex relative z-10"
 			>
 				<AudioPlayer />
-				<h1 className="relative z-30 text-[14.0972222222vw]">Marqui & Arw</h1>
+				<h1 className="relative z-30 text-[19.2vw] leading-[92%] lg:leading-normal lg:text-[14.0972222222vw] text-center flex flex-col lg:block">
+					<span className="whitespace-nowrap overflow-hidden lg:whitespace-normal lg:overflow-visible">
+						Marqui
+					</span>
+					<span className="whitespace-normal lg:whitespace-normal lg:overflow-visible"> & Arw</span>
+				</h1>
 				<svg
 					viewBox="0 0 515 515"
 					fill="none"
 					xmlns="http://www.w3.org/2000/svg"
-					className="w-[38.0152777778vw] block left-1/2 pointer-events-none overflow-visible absolute top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
+					className="w-[100.6173333333vw] lg:w-[38.0152777778vw] block left-1/2 pointer-events-none overflow-visible absolute top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
 				>
 					<path
 						className="fill-transparent"
@@ -33,7 +38,7 @@ export default function Home() {
        A 257.5,257.5 0 1 1 515,257.5"
 					/>
 					<text width="400" fill="#f3e7c3" stroke="none" className="tracking-[0.5px] uppercase">
-						<textPath href="#curve" startOffset="340.937244" style={{ fillOpacity: 1 }}>
+						<textPath href="#curve" startOffset="340.937244">
 							<tspan>¡</tspan>
 							<tspan>E</tspan>
 							<tspan>l</tspan>
@@ -59,7 +64,7 @@ export default function Home() {
 					viewBox="0 0 102 101"
 					fill="none"
 					xmlns="http://www.w3.org/2000/svg"
-					className="block pointer-events-none w-[37.6388888889vw] absolute z-10"
+					className="block pointer-events-none w-[101.2666666667vw] lg:w-[37.6388888889vw] absolute z-10"
 				>
 					<path
 						d="M1 31.531C9.10811 11.6111 27.3263 2.6021 35.8348 0.5"
@@ -90,13 +95,13 @@ export default function Home() {
 						strokeDasharray="1"
 					/>
 				</svg>
-				<div className="aspect-[3/4] absolute w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible -mt-80 -ml-80 -rotate-12 top-1/2 -translate-x-1/2 -translate-y-1/2">
+				<div className="aspect-[3/4] absolute w-[43.2vw] lg:w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible lg:-mt-80 lg:-ml-80 rotate-[-16deg] top-1/2 -translate-x-1/2 -translate-y-1/2">
 					<Image loading="eager" src="/ma-1.jpg" alt="marcos & arw" width="3456" height="5184" />
 				</div>
-				<div className="aspect-[3/4] absolute w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
+				<div className="aspect-[3/4] absolute w-[43.2vw] lg:w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
 					<Image loading="eager" src="/ma-2.jpg" alt="marcos & arw" width="3456" height="5184" />
 				</div>
-				<div className="aspect-[3/4] absolute w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible mt-80 ml-72 rotate-12 top-1/2 -translate-x-1/2 -translate-y-1/2">
+				<div className="aspect-[3/4] absolute w-[43.2vw] lg:w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible lg:mt-80 lg:ml-72 rotate-12 top-1/2 -translate-x-1/2 -translate-y-1/2">
 					<Image
 						loading="eager"
 						src="/ma-3.jpg"
