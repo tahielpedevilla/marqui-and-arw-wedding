@@ -21,7 +21,7 @@ const images = [
 export default function Carousel() {
 	return (
 		<div className="mt-20">
-			<Swiper spaceBetween={24} slidesPerView="auto">
+			<Swiper spaceBetween={24} slidesPerView="auto" className="w-screen">
 				{images.map((image, index) => (
 					<SwiperSlide
 						key={index}
