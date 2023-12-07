@@ -6,7 +6,9 @@ const AudioPlayer = () => {
 	const musicRef = useRef(null)
 	const lenis = useLenis()
 
-	const [showMusicDialog, setShowMusicDialog] = useState(true)
+	const storedChoice = localStorage.getItem("musicChoice")
+	const initialShowMusicDialog = storedChoice === null
+	const [showMusicDialog, setShowMusicDialog] = useState(initialShowMusicDialog)
 	const [isPlaying, setIsPlaying] = useState(false)
 
 	const togglePlay = () => {
@@ -14,7 +16,7 @@ const AudioPlayer = () => {
 			if (isPlaying) {
 				musicRef.current.pause()
 				setIsPlaying(false)
-				lenis.current?.stop();
+				lenis.current?.stop()
 			} else {
 				musicRef.current.play()
 				setIsPlaying(true)
@@ -28,6 +30,8 @@ const AudioPlayer = () => {
 			musicRef.current.play()
 			setIsPlaying(true)
 		}
+		// Save the choice in local storage
+		localStorage.setItem("musicChoice", JSON.stringify(choice))
 	}
 
 	return (
