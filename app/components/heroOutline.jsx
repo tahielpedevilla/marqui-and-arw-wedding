@@ -8,9 +8,8 @@ export default function HeroOutline() {
 
 		const tl = gsap.timeline()
 
-		tl.to(".left-image", { duration: 0.5, x: "-=70%", y: "-=70%" })
-		tl.to(".center-image", { duration: 0.5, x: "0", y: "0" }, 0)
-		tl.to(".right-image", { duration: 0.5, x: "70%", y: "70%" }, 1)
+		tl.to(".left-image", { duration: 0.8, ease: "power3.out", x: "-=70%", y: "-=70%" })
+		tl.to(".right-image", { duration: 0.8, ease: "power3.out", x: "70%", y: "70%" }, "0.1")
 	}, [])
 
 	return (
