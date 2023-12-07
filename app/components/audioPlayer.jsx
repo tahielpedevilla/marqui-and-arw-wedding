@@ -66,7 +66,8 @@ const AudioPlayer = () => {
 			)}
 			<div className="absolute top-4 right-4 z-50">
 				<audio ref={musicRef} src="/JP-Saxe-If-The-World-Was-Ending.mp3" loop />
-				<button onClick={togglePlay} aria-label="Toggle music">
+				<button onClick={togglePlay} aria-label={isPlaying ? "Pausar" : "Reproducir"} className="flex items-center gap-[2px]">
+					<span className="text-sm pt-[2px]">{isPlaying ? "Pausar" : "Reproducir"}</span>
 					{isPlaying ? (
 						<svg
 							xmlns="http://www.w3.org/2000/svg"
