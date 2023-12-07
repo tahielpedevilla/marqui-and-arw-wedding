@@ -1,12 +1,18 @@
 import { useForm } from "react-hook-form"
 import { sendProximosPasos } from "@/utils/send-proximos-pasos"
 import { circular } from "../page"
+import { useState } from "react"
 
 export default function ProximosPasosForm() {
 	const { register, handleSubmit, reset } = useForm()
 
+	const [formSubmitted, setFormSubmitted] = useState(false)
+
 	function onSubmit(data) {
-		sendProximosPasos(data)
+		if (!formSubmitted) {
+			sendProximosPasos(data)
+			setFormSubmitted(true)
+		}
 		reset()
 	}
 
@@ -25,6 +31,7 @@ export default function ProximosPasosForm() {
 			/>
 			<button
 				type="submit"
+				disabled={formSubmitted}
 				className="rounded-lg border py-2 px-6 text-center text-[#262d1f] hover:bg-[#e5d9b3] border-[#f6eed5] flex items-center justify-center leading-snug bg-[#f6eed5] hover:border-[#e5d9b3] transition-colors duration-300"
 			>
 				Enviar

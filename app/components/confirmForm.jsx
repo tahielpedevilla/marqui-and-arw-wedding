@@ -1,12 +1,18 @@
 import { useForm } from "react-hook-form"
 import { sendEmail } from "@/utils/send-email"
 import { circular } from "../page"
+import { useState } from "react"
 
 export default function ConfirmForm() {
 	const { register, handleSubmit, reset } = useForm()
 
+	const [formSubmitted, setFormSubmitted] = useState(false)
+
 	function onSubmit(data) {
-		sendEmail(data)
+		if (!formSubmitted) {
+			sendEmail(data)
+			setFormSubmitted(true)
+		}
 		reset()
 	}
 
@@ -212,6 +218,7 @@ export default function ConfirmForm() {
 
 			<button
 				type="submit"
+				disabled={formSubmitted}
 				className="rounded-lg border py-2 px-12 text-center text-[#262d1f] hover:bg-[#e5d9b3] border-[#f6eed5] flex items-center justify-center leading-snug bg-[#f6eed5] hover:border-[#e5d9b3] transition-colors duration-300 lg:w-fit mt-8 mx-auto"
 			>
 				Enviar
