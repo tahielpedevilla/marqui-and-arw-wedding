@@ -12,7 +12,7 @@ export default function Carousel() {
 				{images.map((image, index) => (
 					<SwiperSlide
 						key={index}
-						className="max-w-[52vw] lg:max-w-[33.33vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
+						className="max-w-[80vw] lg:max-w-[33.33vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
 					>
 						<Image
 							loading="eager"
