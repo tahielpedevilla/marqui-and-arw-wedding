@@ -19,7 +19,7 @@ export async function POST(request) {
 
 	const mailOptions = {
 		from: process.env.MY_EMAIL,
-		to: process.env.MY_EMAIL,
+		to: process.env.RECIPIENT_EMAIL,
 		subject: `Nueva subscripción a reportes de post-boda`,
 		text: confirmationMessage,
 	}
