@@ -25,14 +25,14 @@ export default function Carousel() {
 				{images.map((image, index) => (
 					<SwiperSlide
 						key={index}
-						className="max-w-[80vw] lg:max-w-[27vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
+						className="max-w-[80vw] lg:max-w-[27vw] p-[6px] bg-[#f6eed5] w-full first:ml-6 last:mr-6"
 					>
 						<Image
 							loading="eager"
 							alt={`marcos & arwen ${index}`}
 							width={3456}
 							height={5184}
-							className="shrink-0 aspect-[3/4] object-cover bg-[#f3e7c3]"
+							className="shrink-0 aspect-[3/4] object-cover bg-[#f6eed5]"
 							src={image}
 						/>
 					</SwiperSlide>
@@ -48,7 +48,7 @@ function SwiperNavigationPrev() {
 	const swiper = useSwiper()
 	return (
 		<button
-			className="w-12 h-12 lg:w-16 lg:h-16 flex items-center justify-center rounded-full bg-[#f3e7c3] absolute z-[1] bottom-1/2 left-8 lg:left-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
+			className="w-12 h-12 lg:w-16 lg:h-16 flex items-center justify-center rounded-full bg-[#f6eed5] absolute z-[1] bottom-1/2 left-8 lg:left-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
 			onClick={() => swiper.slidePrev()}
 		>
 			<svg
@@ -69,7 +69,7 @@ function SwiperNavigationNext() {
 	const swiper = useSwiper()
 	return (
 		<button
-			className="w-12 h-12 lg:w-16 lg:h-16 flex items-center justify-center rounded-full bg-[#f3e7c3] absolute z-[1] bottom-1/2 right-8 lg:right-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
+			className="w-12 h-12 lg:w-16 lg:h-16 flex items-center justify-center rounded-full bg-[#f6eed5] absolute z-[1] bottom-1/2 right-8 lg:right-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
 			onClick={() => swiper.slideNext()}
 		>
 			<svg

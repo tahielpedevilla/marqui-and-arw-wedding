@@ -45,18 +45,18 @@ const AudioPlayer = () => {
 				<div
 					className={`${circular.className} fixed inset-0 px-6 flex items-center justify-center z-[9999]`}
 				>
-					<div className="bg-[#38343a] rounded-md shadow-lg py-8 px-6 text-center">
+					<div className="bg-[#262d1f] rounded-md shadow-lg py-8 px-6 text-center">
 						<p>¿Querés ver la invitación mientras escuchas una canción?</p>
 						<div className="mt-4 flex justify-center gap-4">
 							<button
 								onClick={() => handleMusicChoice(true)}
-								className="rounded-lg border py-2 px-6 text-center text-[#38343a] hover:bg-[#d9d0b4] border-[#f3e7c3] flex items-center justify-center leading-snug bg-[#f3e7c3] hover:border-[#d9d0b4] transition-colors duration-300"
+								className="rounded-lg border py-2 px-6 text-center text-[#262d1f] hover:bg-[#e5d9b3] border-[#f6eed5] flex items-center justify-center leading-snug bg-[#f6eed5] hover:border-[#e5d9b3] transition-colors duration-300"
 							>
 								Sí
 							</button>
 							<button
 								onClick={() => handleMusicChoice(false)}
-								className="rounded-lg border py-2 px-6 text-center text-[#d9d0b4] border-[#f3e7c3] flex items-center justify-center leading-snug hover:border-[#d9d0b4] transition-colors duration-300"
+								className="rounded-lg border py-2 px-6 text-center text-[#e5d9b3] border-[#f6eed5] flex items-center justify-center leading-snug hover:border-[#e5d9b3] transition-colors duration-300"
 							>
 								No, gracias.
 							</button>

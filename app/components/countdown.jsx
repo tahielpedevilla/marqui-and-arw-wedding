@@ -34,7 +34,7 @@ export default function CountdownTimer({ targetDate }) {
 	const formatTime = (value) => value.toString().padStart(2, "0")
 
 	return (
-		<section className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-56 z-0">
+		<section className="bg-[#262d1f] h-full justify-center items-center flex relative flex-col py-56 z-0">
 			<h2 className="text-lg lg:text-2xl tracking-widest lg:tracking-wide">
 				CUENTA REGRESIVA PARA LA BODA
 			</h2>

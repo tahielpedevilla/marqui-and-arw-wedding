@@ -39,7 +39,7 @@ export default function Navbar() {
 	return (
 		<>
 			<header
-				className={`${circular.className} bg-[#38343a] duration-300 p-1 fixed z-50 bottom-6 rounded-xl -translate-x-1/2 left-1/2 border border-[#49454c] w-full max-w-max`}
+				className={`${circular.className} bg-[#262d1f] duration-300 p-1 fixed z-50 bottom-6 rounded-xl -translate-x-1/2 left-1/2 border border-[#49454c] w-full max-w-max`}
 			>
 				<nav className="hidden lg:flex items-center justify-between">
 					<ul className="flex space-x-1">
@@ -47,7 +47,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
 								href="#inicio"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
 							>
 								Inicio
 							</a>
@@ -56,7 +56,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#nosotros")}
 								href="#nosotros"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
 							>
 								Nosotros
 							</a>
@@ -65,7 +65,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#regalos")}
 								href="#regalos"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
 							>
 								Regalos
 							</a>
@@ -74,7 +74,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#confirmar")}
 								href="#confirmar"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
 							>
 								Confirmar
 							</a>
@@ -83,7 +83,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#proximos-pasos")}
 								href="#proximos-pasos"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
 							>
 								Próximos Pasos
 							</a>
@@ -91,12 +91,12 @@ export default function Navbar() {
 					</ul>
 				</nav>
 				<div className="lg:hidden">
-					<ul className="overflow-hidden h-0 menu-mobile-wrapper flex flex-col space-y-1 text-[#f3e7c3]">
+					<ul className="overflow-hidden h-0 menu-mobile-wrapper flex flex-col space-y-1 text-[#f6eed5]">
 						<li className="menu-mobile-li">
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
 								href="#inicio"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
 							>
 								Inicio
 							</a>
@@ -105,7 +105,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#nosotros")}
 								href="#nosotros"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
 							>
 								Nosotros
 							</a>
@@ -114,7 +114,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#regalos")}
 								href="#regalos"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
 							>
 								Regalos
 							</a>
@@ -123,7 +123,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#confirmar")}
 								href="#confirmar"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
 							>
 								Confirmar
 							</a>
@@ -132,7 +132,7 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#proximos-pasos")}
 								href="#proximos-pasos"
-								className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
 							>
 								Próximos Pasos
 							</a>
@@ -141,7 +141,7 @@ export default function Navbar() {
 					<button
 						onClick={toggleMenu}
 						ref={menuButton}
-						className="text-[#f3e7c3] w-full px-4 py-2 focus:outline-none z-10 gap-4 flex items-center justify-between"
+						className="text-[#f6eed5] w-full px-4 py-2 focus:outline-none z-10 gap-4 flex items-center justify-between"
 					>
 						Menu
 						<svg

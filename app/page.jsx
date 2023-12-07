@@ -59,7 +59,7 @@ export default function Home() {
 			</section>
 			<section
 				id="regalos"
-				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
+				className="bg-[#262d1f] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
 				<Image src="/gifts.svg" width="115" height="68" alt="gifts" />
 				<h2 className="text-6xl mt-8">Regalos</h2>
@@ -94,10 +94,10 @@ export default function Home() {
 				className="h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
 				<div className="lg:flex items-center justify-between absolute z-10 w-full top-0 h-full hidden">
-					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
+					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f6eed5] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
 						<Image src="/ma-8.jpg" priority alt="marcos & arw" width="3456" height="5184" />
 					</div>
-					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
+					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f6eed5] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
 						<Image src="/ma-5.jpg" alt="marcos & arw" width="3456" height="5184" />
 					</div>
 				</div>
@@ -135,7 +135,7 @@ export default function Home() {
 			</section>
 			<section
 				id="proximos-pasos"
-				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
+				className="bg-[#262d1f] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
 				<h2 className="text-4xl text-center lg:text-6xl mt-8">Próximos pasos</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
