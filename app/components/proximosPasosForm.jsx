@@ -12,7 +12,7 @@ export default function ProximosPasosForm() {
 
 	return (
 		<form
-			className={`flex mt-4 lg:mt-8 place-items-center border-[#f6eed5] border p-1 rounded-xl relative w-full md:max-w-sm ${circular.className}`}
+			className={`flex mt-2 lg:mt-4 place-items-center border-[#f6eed5] border p-1 rounded-xl relative w-full md:max-w-sm ${circular.className}`}
 			onSubmit={handleSubmit(onSubmit)}
 		>
 			<input

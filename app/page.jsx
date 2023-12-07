@@ -147,12 +147,9 @@ export default function Home() {
 					España donde comenzaríamos nuestra vida de casados.
 				</p>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Para los que no sepan, estaremos enviando noticas y reportes de manera mensual de todo de
-					haremos en españa como misioneros, si te gustaría recibir nuestros reportes post boda.
+					Para los que no sepan, estaremos enviando noticias y actualizaciones mensuales sobre nuestra vida como recién casados en España. Si te gustaría recibir nuestros reportes podes suscribirte acá.
 				</p>
-				<h3 className="text-2xl lg:text-4xl mt-8 text-center">
-					Enterate de todas nuestros reportes
-				</h3>
+				<h3 className="text-center text-4xl mt-4">¡Suscribite acá!</h3>
 				<ProximosPasosForm />
 			</section>
 		</main>
