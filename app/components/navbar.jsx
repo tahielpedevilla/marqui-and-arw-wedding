@@ -39,7 +39,7 @@ export default function Navbar() {
 	return (
 		<>
 			<header
-				className={`${circular.className} bg-[#262d1f] duration-300 p-1 fixed z-50 bottom-6 rounded-xl -translate-x-1/2 left-1/2 border border-[#49454c] w-full max-w-max`}
+				className={`${circular.className} bg-[#262d1f] duration-300 p-1 fixed z-50 bottom-6 rounded-xl -translate-x-1/2 left-1/2 border border-[#303a27] w-full max-w-max`}
 			>
 				<nav className="hidden lg:flex items-center justify-between">
 					<ul className="flex space-x-1">
