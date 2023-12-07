@@ -89,7 +89,7 @@ export default function Navbar() {
 					</ul>
 				</nav>
 				<div className="lg:hidden">
-					<ul className="overflow-hidden menu-mobile-wrapper flex flex-col space-y-2 text-[#f3e7c3]">
+					<ul className="overflow-hidden h-0 menu-mobile-wrapper flex flex-col space-y-2 text-[#f3e7c3]">
 						<li className="menu-mobile-li">
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
