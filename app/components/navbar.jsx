@@ -25,7 +25,7 @@ export default function Navbar() {
 				duration: 0.5,
 				ease: "power3.out",
 			},
-		);
+		)
 
 		tl.to(".menu-mobile-wrapper", {
 			height: isOpen ? "auto" : 0,

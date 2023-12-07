@@ -32,7 +32,7 @@ export default function ConfirmForm() {
 				placeholder="Escribí tu WhatsApp"
 				required
 				type="text"
-				className="bg-transparent w-full border rounded-xl placeholder:text-[#f3e7c3] border-[#f3e7c3] hover:border-[#f3e7c3] hover:ring-0 text-[#f3e7c3] relative z-10 focus:outline-none px-4 py-2"
+				className="bg-transparent w-full border rounded-xl placeholder:text-[#f3e7c3] border-[#f3e7c3] hover:border-[#f3e7c3] focus:ring-1 ring-current text-[#f3e7c3] relative z-10 focus:outline-none px-4 py-2"
 				{...register("whatsapp", { required: true })}
 			/>
 

@@ -35,31 +35,51 @@ export default function CountdownTimer({ targetDate }) {
 
 	return (
 		<section className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-56 z-0">
-			<h2 className="text-lg lg:text-2xl tracking-widest lg:tracking-wide">CUENTA REGRESIVA PARA LA BODA</h2>
+			<h2 className="text-lg lg:text-2xl tracking-widest lg:tracking-wide">
+				CUENTA REGRESIVA PARA LA BODA
+			</h2>
 			<ul className="flex justify-center items-center mt-8 space-x-4 lg:space-x-8">
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-[9vw] leading-none block lg:text-9xl proportional-nums">
+					<span
+						suppressHydrationWarning
+						className="text-[9vw] leading-none block lg:text-9xl proportional-nums"
+					>
 						{formatTime(timeLeft.days)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>días</span>
 				</li>
-				<span className="text-[9vw] leading-none block lg:text-9xl proportional-nums -mt-4 lg:-mt-8">:</span>
+				<span className="text-[9vw] leading-none block lg:text-9xl proportional-nums -mt-4 lg:-mt-8">
+					:
+				</span>
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-[9vw] leading-none block lg:text-9xl proportional-nums">
+					<span
+						suppressHydrationWarning
+						className="text-[9vw] leading-none block lg:text-9xl proportional-nums"
+					>
 						{formatTime(timeLeft.hours)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>horas</span>
 				</li>
-				<span className="text-[9vw] leading-none block lg:text-9xl proportional-nums -mt-4 lg:-mt-8">:</span>
+				<span className="text-[9vw] leading-none block lg:text-9xl proportional-nums -mt-4 lg:-mt-8">
+					:
+				</span>
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-[9vw] leading-none block lg:text-9xl proportional-nums">
+					<span
+						suppressHydrationWarning
+						className="text-[9vw] leading-none block lg:text-9xl proportional-nums"
+					>
 						{formatTime(timeLeft.minutes)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>minutos</span>
 				</li>
-				<span className="text-[9vw] leading-none block lg:text-9xl proportional-nums -mt-4 lg:-mt-8">:</span>
+				<span className="text-[9vw] leading-none block lg:text-9xl proportional-nums -mt-4 lg:-mt-8">
+					:
+				</span>
 				<li className="flex flex-col items-center">
-					<span suppressHydrationWarning className="text-[9vw] leading-none block lg:text-9xl proportional-nums">
+					<span
+						suppressHydrationWarning
+						className="text-[9vw] leading-none block lg:text-9xl proportional-nums"
+					>
 						{formatTime(timeLeft.seconds)}
 					</span>
 					<span className={`text-lg text-center mx-auto`}>segundos</span>

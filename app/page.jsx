@@ -7,6 +7,7 @@ import Carousel from "./components/carousel"
 import ConfirmForm from "./components/confirmForm"
 
 import HeroOutline from "./components/heroOutline"
+import ProximosPasosForm from "./components/proximosPasosForm"
 
 export const circular = localFont({ src: "./../public/circular.woff2" })
 
@@ -149,23 +150,10 @@ export default function Home() {
 					Para los que no sepan, estaremos enviando noticas y reportes de manera mensual de todo de
 					haremos en españa como misioneros, si te gustaría recibir nuestros reportes post boda.
 				</p>
-				<h3 className="text-2xl lg:text-4xl mt-8 text-center">Enterate de todas nuestros reportes</h3>
-				<form
-					className={`flex mt-4 lg:mt-8 place-items-center border-[#f3e7c3] border p-1 rounded-xl relative w-full lg:max-w-sm ${circular.className}`}
-				>
-					<input
-						className="bg-transparent w-full border-none placeholder:text-[#f3e7c3] text-[#f3e7c3] relative z-10 focus:border-none focus:outline-none px-2"
-						type="text"
-						name="whatsapp"
-						placeholder="Escribí tu WhatsApp"
-					/>
-					<button
-						type="submit"
-						className="rounded-lg border py-2 px-6 text-center text-[#38343a] hover:bg-[#d9d0b4] border-[#f3e7c3] flex items-center justify-center leading-snug bg-[#f3e7c3] hover:border-[#d9d0b4] transition-colors duration-300"
-					>
-						Enviar
-					</button>
-				</form>
+				<h3 className="text-2xl lg:text-4xl mt-8 text-center">
+					Enterate de todas nuestros reportes
+				</h3>
+				<ProximosPasosForm />
 			</section>
 		</main>
 	)

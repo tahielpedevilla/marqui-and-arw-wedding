@@ -1,7 +1,5 @@
 export function sendEmail(data) {
-	const apiEndpoint = "/api/email"
-
-	fetch(apiEndpoint, {
+	fetch("/api/email", {
 		method: "POST",
 		body: JSON.stringify(data),
 	})
