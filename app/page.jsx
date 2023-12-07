@@ -139,15 +139,17 @@ export default function Home() {
 			>
 				<h2 className="text-4xl text-center lg:text-6xl mt-8">Próximos pasos</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Como saben, Arw está viviendo en España ya hace 1 año y ambos entendemos que Dios no llama
-					a echar raíces en esa tierra.
+					Como saben, Arw está viviendo en España ya hace 1 año y ambos entendemos que Dios nos
+					llama a echar raíces en esa tierra.
 				</p>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Es por eso que el 4 de marzo nos vamos a nuestra luna de miel y de ahí volamos directo a
-					España donde comenzaríamos nuestra vida de casados.
+					Es por eso que el 4 de marzo nos vamos a nuestra luna de miel y desde allí volamos directo
+					a España, donde comenzaremos nuestra vida como casados.
 				</p>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Para los que no sepan, estaremos enviando noticias y actualizaciones mensuales sobre nuestra vida como recién casados en España. Si te gustaría recibir nuestros reportes podes suscribirte acá.
+					Para los que no sepan, estaremos enviando noticias y actualizaciones mensuales sobre
+					nuestra vida como recién casados en España. Si te gustaría recibir nuestros reportes podes
+					suscribirte acá.
 				</p>
 				<h3 className="text-center text-4xl mt-4">¡Suscribite acá!</h3>
 				<ProximosPasosForm />
