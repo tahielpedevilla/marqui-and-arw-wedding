@@ -1,8 +1,8 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { useLenis } from "@studio-freight/react-lenis"
 import { gsap } from "gsap"
+import { useLenis } from "@studio-freight/react-lenis"
 import { circular } from "../page"
 import AudioPlayer from "./audioPlayer"
 
@@ -22,14 +22,16 @@ export default function Navbar() {
 				opacity: isOpen ? 1 : 0,
 				y: "0", // Animates from 100% to 0, bringing the element up
 				stagger: 0.1,
-				duration: 0.5,
+				duration: 0.8,
 				ease: "power3.out",
 			},
 		)
 
 		tl.to(".menu-mobile-wrapper", {
 			height: isOpen ? "auto" : 0,
-			duration: 0.5,
+			pointerEvents: isOpen ? "auto" : "none",
+			marginBottom: isOpen ? "8px" : 0,
+			duration: 0.8,
 			ease: "power3.inOut",
 		})
 	}, [isOpen])
@@ -40,7 +42,7 @@ export default function Navbar() {
 				className={`${circular.className} bg-[#38343a] duration-300 p-1 fixed z-50 bottom-6 rounded-xl -translate-x-1/2 left-1/2 border border-[#49454c] w-full max-w-max`}
 			>
 				<nav className="hidden lg:flex items-center justify-between">
-					<ul className="flex space-x-2">
+					<ul className="flex space-x-1">
 						<li>
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
@@ -89,7 +91,7 @@ export default function Navbar() {
 					</ul>
 				</nav>
 				<div className="lg:hidden">
-					<ul className="overflow-hidden h-0 menu-mobile-wrapper flex flex-col space-y-2 text-[#f3e7c3]">
+					<ul className="overflow-hidden h-0 menu-mobile-wrapper flex flex-col space-y-1 text-[#f3e7c3]">
 						<li className="menu-mobile-li">
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
