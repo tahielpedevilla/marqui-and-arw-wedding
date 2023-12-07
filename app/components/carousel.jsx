@@ -3,7 +3,20 @@ import { Swiper, SwiperSlide, useSwiper } from "swiper/react"
 
 import "swiper/css"
 
-const images = ["/ma-1.jpg", "/ma-2.jpg", "/ma-3.jpg", "/ma-4.jpg", "/ma-6.jpg"]
+const images = [
+	"/ma-12.jpg",
+	"/ma-11.jpg",
+	"/ma-10.jpg",
+	"/ma-9.jpg",
+	"/ma-8.jpg",
+	"/ma-7.jpg",
+	"/ma-6.jpg",
+	"/ma-5.jpg",
+	"/ma-4.jpg",
+	"/ma-3.jpg",
+	"/ma-2.jpg",
+	"/ma-1.jpg",
+]
 
 export default function Carousel() {
 	return (
@@ -12,7 +25,7 @@ export default function Carousel() {
 				{images.map((image, index) => (
 					<SwiperSlide
 						key={index}
-						className="max-w-[80vw] lg:max-w-[33.33vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
+						className="max-w-[80vw] lg:max-w-[27vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
 					>
 						<Image
 							loading="eager"

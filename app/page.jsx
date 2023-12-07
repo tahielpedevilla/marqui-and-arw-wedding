@@ -95,10 +95,10 @@ export default function Home() {
 			>
 				<div className="lg:flex items-center justify-between absolute z-10 w-full top-0 h-full hidden">
 					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
-						<Image src="/ma-2.jpg" priority alt="marcos & arw" width="3456" height="5184" />
+						<Image src="/ma-8.jpg" priority alt="marcos & arw" width="3456" height="5184" />
 					</div>
 					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
-						<Image src="/ma-3.jpg" alt="marcos & arw" width="3456" height="5184" />
+						<Image src="/ma-5.jpg" alt="marcos & arw" width="3456" height="5184" />
 					</div>
 				</div>
 				<div className="text-center">
