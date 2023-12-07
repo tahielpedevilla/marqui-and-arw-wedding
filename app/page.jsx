@@ -4,8 +4,9 @@ import localFont from "next/font/local"
 import Image from "next/image"
 import CountdownTimer from "./components/countdown"
 import Carousel from "./components/carousel"
-import AudioPlayer from "./components/audioPlayer"
 import ConfirmForm from "./components/confirmForm"
+
+import HeroOutline from "./components/heroOutline"
 
 export const circular = localFont({ src: "./../public/circular.woff2" })
 
@@ -16,134 +17,48 @@ export default function Home() {
 				id="inicio"
 				className="h-screen justify-center flex-col items-center flex relative z-10"
 			>
-				<AudioPlayer />
 				<h1 className="relative z-30 text-[19.2vw] leading-[92%] lg:leading-normal lg:text-[14.0972222222vw] text-center flex flex-col lg:block">
 					<span className="whitespace-nowrap overflow-hidden lg:whitespace-normal lg:overflow-visible">
 						Marqui
 					</span>
 					<span className="whitespace-normal lg:whitespace-normal lg:overflow-visible"> & Arw</span>
 				</h1>
-				<svg
-					viewBox="0 0 515 515"
-					fill="none"
-					xmlns="http://www.w3.org/2000/svg"
-					className="w-[100.6173333333vw] lg:w-[38.0152777778vw] block left-1/2 pointer-events-none overflow-visible absolute top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
-				>
-					<path
-						className="fill-transparent"
-						id="curve"
-						transform="rotate(-180, 257.5, 257.5)"
-						d="M 515,257.5
-       A 257.5,257.5 0 1 1 0,257.5
-       A 257.5,257.5 0 1 1 515,257.5"
-					/>
-					<text width="400" fill="#f3e7c3" stroke="none" className="tracking-[0.5px] uppercase">
-						<textPath href="#curve" startOffset="340.937244">
-							<tspan>¡</tspan>
-							<tspan>E</tspan>
-							<tspan>l</tspan>
-							<tspan>l</tspan>
-							<tspan>a</tspan>
-							<tspan> </tspan>
-							<tspan>d</tspan>
-							<tspan>i</tspan>
-							<tspan>j</tspan>
-							<tspan>o</tspan>
-							<tspan> </tspan>
-							<tspan>q</tspan>
-							<tspan>u</tspan>
-							<tspan>e</tspan>
-							<tspan> </tspan>
-							<tspan>s</tspan>
-							<tspan>í</tspan>
-							<tspan>!</tspan>
-						</textPath>
-					</text>
-				</svg>
-				<svg
-					viewBox="0 0 102 101"
-					fill="none"
-					xmlns="http://www.w3.org/2000/svg"
-					className="block pointer-events-none w-[101.2666666667vw] lg:w-[37.6388888889vw] absolute z-10"
-				>
-					<path
-						d="M1 31.531C9.10811 11.6111 27.3263 2.6021 35.8348 0.5"
-						pathLength="1"
-						className=" stroke-[#f3e7c3] stroke-[0.25px] opacity-40"
-						strokeDashoffset="2"
-						strokeDasharray="1"
-					/>
-					<path
-						d="M65.9648 0.600586C87.4864 6.70669 97.2962 23.4234 100.8 31.5315"
-						pathLength="1"
-						className=" stroke-[#f3e7c3] stroke-[0.25px] opacity-40"
-						strokeDashoffset="2"
-						strokeDasharray="1"
-					/>
-					<path
-						d="M101 72.9727C94.4936 88.7885 83.1822 96.4962 78.2773 99.299"
-						pathLength="1"
-						className=" stroke-[#f3e7c3] stroke-[0.25px] opacity-40"
-						strokeDashoffset="2"
-						strokeDasharray="1"
-					/>
-					<path
-						d="M24.5235 99.9992C9.7087 91.2904 3.30229 79.3785 1.40039 74.6738"
-						pathLength="1"
-						className=" stroke-[#f3e7c3] stroke-[0.25px] opacity-40"
-						strokeDashoffset="2"
-						strokeDasharray="1"
-					/>
-				</svg>
-				<div className="aspect-[3/4] absolute w-[43.2vw] lg:w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible lg:-mt-80 lg:-ml-80 rotate-[-16deg] top-1/2 -translate-x-1/2 -translate-y-1/2">
-					<Image loading="eager" src="/ma-1.jpg" alt="marcos & arw" width="3456" height="5184" />
-				</div>
-				<div className="aspect-[3/4] absolute w-[43.2vw] lg:w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-					<Image loading="eager" src="/ma-2.jpg" alt="marcos & arw" width="3456" height="5184" />
-				</div>
-				<div className="aspect-[3/4] absolute w-[43.2vw] lg:w-80 left-1/2 pointer-events-none p-[6px] bg-[#f3e7c3] overflow-visible lg:mt-80 lg:ml-72 rotate-12 top-1/2 -translate-x-1/2 -translate-y-1/2">
-					<Image
-						loading="eager"
-						src="/ma-3.jpg"
-						priority
-						alt="marcos & arw"
-						width="3456"
-						height="5184"
-					/>
-				</div>
+				<HeroOutline />
 			</section>
 			<CountdownTimer />
 			<section
 				id="nosotros"
 				className="h-full justify-center items-center flex relative flex-col py-32"
 			>
-				<h2 className="text-6xl">Nosotros</h2>
-				<p className={`${circular.className} max-w-prose text-center text-lg mt-8`}>
-					Marqui, apasionado del fútbol, el café y las charlas largas. Fan de Arw y extremadamente
-					pensador.
-				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg`}>
-					Arw, obsesiva de planear proyectos y fan de la creación de contenido. Enamorada de Marqui
-					y extremadamente influyente.
-				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Somos dos pibes que, después de trabajar muchos años juntos en la iglesia y servir en las
-					mismas áreas, nos enamoramos (a decir verdad, él se enamoró primero).
-				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					El 2 de marzo de 2020, Marqui me regaló una carta donde expresaba todo lo que sentía por
-					mí, y aunque no quería saber nada con él, casi 4 años después estamos aquí por vivir el
-					día más importante de nuestras vidas.
-				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Ambos somos visionarios, nos gusta vivir desafíos y, sobre todo, cumplir lo que Dios nos
-					pide.
-				</p>
+				<div className="px-6 lg:px-0">
+					<h2 className="text-4xl text-center lg:text-6xl">Nosotros</h2>
+					<p className={`${circular.className} max-w-prose text-center text-lg mt-8`}>
+						Marqui, apasionado del fútbol, el café y las charlas largas. Fan de Arw y extremadamente
+						pensador.
+					</p>
+					<p className={`${circular.className} max-w-prose text-center text-lg`}>
+						Arw, obsesiva de planear proyectos y fan de la creación de contenido. Enamorada de
+						Marqui y extremadamente influyente.
+					</p>
+					<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
+						Somos dos pibes que, después de trabajar muchos años juntos en la iglesia y servir en
+						las mismas áreas, nos enamoramos (a decir verdad, él se enamoró primero).
+					</p>
+					<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
+						El 2 de marzo de 2020, Marqui me regaló una carta donde expresaba todo lo que sentía por
+						mí, y aunque no quería saber nada con él, casi 4 años después estamos aquí por vivir el
+						día más importante de nuestras vidas.
+					</p>
+					<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
+						Ambos somos visionarios, nos gusta vivir desafíos y, sobre todo, cumplir lo que Dios nos
+						pide.
+					</p>
+				</div>
 				<Carousel />
 			</section>
 			<section
 				id="regalos"
-				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32"
+				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
 				<Image src="/gifts.svg" width="115" height="68" alt="gifts" />
 				<h2 className="text-6xl mt-8">Regalos</h2>
@@ -157,30 +72,36 @@ export default function Home() {
 				</p>
 				<ul className={`${circular.className} max-w-prose text-center text-lg py-2`}>
 					<li>
-						<b>Dolares o euros en efectivo:</b> el día de la boda habrá una urna
+						<p>
+							<b>Dolares o euros en efectivo:</b> el día de la boda habrá una urna.
+						</p>
 					</li>
 					<li>
-						<b>Transferencia bancaria:</b> marcos.d.benitez (Mercado Pago)
+						<p>
+							<b>Transferencia bancaria:</b> marcos.d.benitez (Mercado Pago)
+						</p>
 					</li>
 					<li>
-						<b>PayPal:</b> @apentimalle
+						<p>
+							<b>PayPal:</b> @apentimalle
+						</p>
 					</li>
 				</ul>
 			</section>
 			<section
 				id="confirmar"
-				className="h-full justify-center items-center flex relative flex-col py-32"
+				className="h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
-				<div className="flex items-center justify-between absolute z-10 w-full top-0 h-full">
-					<div className="aspect-[3/4] w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
+				<div className="lg:flex items-center justify-between absolute z-10 w-full top-0 h-full hidden">
+					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
 						<Image src="/ma-2.jpg" priority alt="marcos & arw" width="3456" height="5184" />
 					</div>
-					<div className="aspect-[3/4] w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
+					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
 						<Image src="/ma-3.jpg" alt="marcos & arw" width="3456" height="5184" />
 					</div>
 				</div>
 				<div className="text-center">
-					<h2 className="text-6xl">Confirma tu lugar</h2>
+					<h2 className="text-4xl text-center lg:text-6xl">Confirma tu lugar</h2>
 
 					<p className={`${circular.className} max-w-prose text-lg py-2`}>
 						Queremos invitarte a compartir con nosotros el día más importante de nuestras vidas.
@@ -194,7 +115,7 @@ export default function Home() {
 					</p>
 
 					<div className="flex flex-col items-center mt-8">
-						<h4 className="text-4xl">Menú</h4>
+						<h4 className="text-3xl lg:text-4xl">Menú</h4>
 
 						<p className={`${circular.className} max-w-prose text-lg py-2`}>
 							<strong>Entrada:</strong> Bondiola a cerveza <br />
@@ -203,7 +124,7 @@ export default function Home() {
 							<strong>Bebida:</strong> Vino, gaseosas o agua
 						</p>
 
-						<h4 className="text-3xl mt-8">Menú infantil</h4>
+						<h4 className="text-2xl lg:text-3xl mt-8">Menú infantil</h4>
 						<p className={`${circular.className} max-w-prose text-lg py-2`}>
 							Milanesas de pollo con papas
 						</p>
@@ -213,9 +134,9 @@ export default function Home() {
 			</section>
 			<section
 				id="proximos-pasos"
-				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32"
+				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
-				<h2 className="text-6xl mt-8">Próximos pasos</h2>
+				<h2 className="text-4xl text-center lg:text-6xl mt-8">Próximos pasos</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
 					Como saben, Arw está viviendo en España ya hace 1 año y ambos entendemos que Dios no llama
 					a echar raíces en esa tierra.
@@ -228,9 +149,9 @@ export default function Home() {
 					Para los que no sepan, estaremos enviando noticas y reportes de manera mensual de todo de
 					haremos en españa como misioneros, si te gustaría recibir nuestros reportes post boda.
 				</p>
-				<h3 className="text-4xl mt-8">Enterate de todas nuestros reportes</h3>
+				<h3 className="text-2xl lg:text-4xl mt-8 text-center">Enterate de todas nuestros reportes</h3>
 				<form
-					className={`flex mt-8 place-items-center border-[#f3e7c3] border p-1 rounded-xl relative w-full lg:max-w-sm ${circular.className}`}
+					className={`flex mt-4 lg:mt-8 place-items-center border-[#f3e7c3] border p-1 rounded-xl relative w-full lg:max-w-sm ${circular.className}`}
 				>
 					<input
 						className="bg-transparent w-full border-none placeholder:text-[#f3e7c3] text-[#f3e7c3] relative z-10 focus:border-none focus:outline-none px-2"

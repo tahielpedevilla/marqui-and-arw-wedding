@@ -64,7 +64,7 @@ const AudioPlayer = () => {
 					</div>
 				</div>
 			)}
-			<div className="absolute top-4 right-4">
+			<div className="absolute top-4 right-4 z-50">
 				<audio ref={musicRef} src="/JP-Saxe-If-The-World-Was-Ending.mp3" loop />
 				<button onClick={togglePlay} aria-label="Toggle music">
 					{isPlaying ? (

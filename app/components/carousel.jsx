@@ -12,7 +12,7 @@ export default function Carousel() {
 				{images.map((image, index) => (
 					<SwiperSlide
 						key={index}
-						className="max-w-[33.33vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
+						className="max-w-[52vw] lg:max-w-[33.33vw] p-[6px] bg-[#f3e7c3] w-full first:ml-6 last:mr-6"
 					>
 						<Image
 							loading="eager"
@@ -35,7 +35,7 @@ function SwiperNavigationPrev() {
 	const swiper = useSwiper()
 	return (
 		<button
-			className="w-16 h-16 flex items-center justify-center rounded-full bg-[#f3e7c3] absolute z-[1] bottom-1/2 left-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
+			className="w-12 h-12 lg:w-16 lg:h-16 flex items-center justify-center rounded-full bg-[#f3e7c3] absolute z-[1] bottom-1/2 left-8 lg:left-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
 			onClick={() => swiper.slidePrev()}
 		>
 			<svg
@@ -44,7 +44,7 @@ function SwiperNavigationPrev() {
 				viewBox="0 0 24 24"
 				strokeWidth={1.5}
 				stroke="#778768"
-				className="w-7 h-7"
+				className="w-6 h-6 lg:w-7 lg:h-7"
 			>
 				<path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
 			</svg>
@@ -56,7 +56,7 @@ function SwiperNavigationNext() {
 	const swiper = useSwiper()
 	return (
 		<button
-			className="w-16 h-16 flex items-center justify-center rounded-full bg-[#f3e7c3] absolute z-[1] bottom-1/2 right-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
+			className="w-12 h-12 lg:w-16 lg:h-16 flex items-center justify-center rounded-full bg-[#f3e7c3] absolute z-[1] bottom-1/2 right-8 lg:right-40 translate-y-1/2 lg:hover:scale-105 transition-transform duration-500 ease-out"
 			onClick={() => swiper.slideNext()}
 		>
 			<svg
@@ -65,7 +65,7 @@ function SwiperNavigationNext() {
 				viewBox="0 0 24 24"
 				strokeWidth={1.5}
 				stroke="#778768"
-				className="w-7 h-7"
+				className="w-6 h-6 lg:w-7 lg:h-7"
 			>
 				<path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
 			</svg>
