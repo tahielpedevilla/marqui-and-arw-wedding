@@ -43,7 +43,7 @@ const AudioPlayer = () => {
 		<>
 			{showMusicDialog && (
 				<div
-					className={`${circular.className} fixed inset-0 flex items-center justify-center z-[9999]`}
+					className={`${circular.className} fixed inset-0 px-6 flex items-center justify-center z-[9999]`}
 				>
 					<div className="bg-[#38343a] rounded-md shadow-lg py-8 px-6 text-center">
 						<p>¿Querés ver la invitación mientras escuchas una canción?</p>
