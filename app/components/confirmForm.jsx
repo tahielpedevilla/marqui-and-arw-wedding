@@ -1,6 +1,6 @@
 import { useForm } from "react-hook-form"
 import { sendEmail } from "@/utils/send-email"
-import { circular } from "./page"
+import { circular } from "../page"
 
 export default function ConfirmForm() {
 	const { register, handleSubmit, reset } = useForm()
@@ -22,7 +22,7 @@ export default function ConfirmForm() {
 				placeholder="Escribí acá tu nombre"
 				required
 				type="text"
-				className="bg-transparent w-full border rounded-xl placeholder:text-[#f3e7c3] border-[#f3e7c3] hover:border-[#f3e7c3] hover:ring-0 text-[#f3e7c3] relative z-10 focus:outline-none px-4 py-2"
+				className="bg-transparent w-full border rounded-xl placeholder:text-[#f3e7c3] border-[#f3e7c3] hover:border-[#f3e7c3] focus:ring-1 ring-current text-[#f3e7c3] relative z-10 focus:outline-none px-4 py-2"
 				{...register("name", { required: true })}
 			/>
 			<label className="text-sm pb-1 mt-4" htmlFor="correo">

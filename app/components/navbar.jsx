@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { circular } from "./page"
+import { circular } from "../page"
 import { useLenis } from "@studio-freight/react-lenis"
 
 export default function Navbar() {
@@ -9,13 +9,14 @@ export default function Navbar() {
 
 	return (
 		<header
-			className={`${circular.className} bg-[#38343a] p-2 fixed z-50 bottom-4 rounded-xl -translate-x-1/2 left-1/2 border border-[#49454c]`}
+			className={`${circular.className} bg-[#38343a] p-2 fixed z-50 bottom-4 rounded-xl -translate-x-1/2 left-1/2 border border-[#49454c] w-full max-w-max`}
 		>
 			<nav className="hidden lg:flex items-center justify-between">
 				<ul className="flex space-x-2">
 					<li>
 						<a
 							onClick={() => lenis.scrollTo("#inicio")}
+							href="#inicio"
 							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
 						>
 							Inicio
@@ -24,6 +25,7 @@ export default function Navbar() {
 					<li>
 						<a
 							onClick={() => lenis.scrollTo("#nosotros")}
+							href="#nosotros"
 							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
 						>
 							Nosotros
@@ -32,6 +34,7 @@ export default function Navbar() {
 					<li>
 						<a
 							onClick={() => lenis.scrollTo("#regalos")}
+							href="#regalos"
 							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
 						>
 							Regalos
@@ -40,6 +43,7 @@ export default function Navbar() {
 					<li>
 						<a
 							onClick={() => lenis.scrollTo("#confirmar")}
+							href="#confirmar"
 							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
 						>
 							Confirmar
@@ -48,6 +52,7 @@ export default function Navbar() {
 					<li>
 						<a
 							onClick={() => lenis.scrollTo("#proximos-pasos")}
+							href="#proximos-pasos"
 							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
 						>
 							Próximos Pasos
@@ -67,28 +72,58 @@ function MenuMobile() {
 
 	return (
 		<div className="lg:hidden">
-			<button onClick={toggleMenu} className="text-[#f3e7c3] focus:outline-none">
-				Toggle Menu
-			</button>
 			{isOpen && (
-				<ul className="flex flex-col space-y-2 text-[#f3e7c3] mt-2">
+				<ul className="flex flex-col space-y-2 text-[#f3e7c3] mb-2">
 					<li>
-						<a href="#inicio">Inicio</a>
+						<a
+							onClick={() => lenis.scrollTo("#inicio")}
+							href="#inicio"
+							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+						>
+							Inicio
+						</a>
 					</li>
 					<li>
-						<a href="#nosotros">Nosotros</a>
+						<a
+							onClick={() => lenis.scrollTo("#nosotros")}
+							href="#nosotros"
+							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+						>
+							Nosotros
+						</a>
 					</li>
 					<li>
-						<a href="#regalos">Regalos</a>
+						<a
+							onClick={() => lenis.scrollTo("#regalos")}
+							href="#regalos"
+							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+						>
+							Regalos
+						</a>
 					</li>
 					<li>
-						<a href="#confirmar">Confirmar</a>
+						<a
+							onClick={() => lenis.scrollTo("#confirmar")}
+							href="#confirmar"
+							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+						>
+							Confirmar
+						</a>
 					</li>
 					<li>
-						<a href="#proximos-pasos">Próximos Pasos</a>
+						<a
+							onClick={() => lenis.scrollTo("#proximos-pasos")}
+							href="#proximos-pasos"
+							className="w-full px-4 py-2 text-[#f3e7c3] select-none hover:bg-[#f3e7c3] hover:text-[#38343a] block rounded-lg transition-colors duration-150 ease-out"
+						>
+							Próximos Pasos
+						</a>
 					</li>
 				</ul>
 			)}
+			<button onClick={toggleMenu} className="text-[#f3e7c3] px-4 py-2 focus:outline-none">
+				Menu
+			</button>
 		</div>
 	)
 }

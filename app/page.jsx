@@ -2,13 +2,11 @@
 
 import localFont from "next/font/local"
 import Image from "next/image"
-import { useEffect } from "react"
-import CountdownTimer from "./countdown"
-import Carousel from "./carousel"
-import AudioPlayer from "./audioPlayer"
-import ConfirmForm from "./confirmForm"
+import CountdownTimer from "./components/countdown"
+import Carousel from "./components/carousel"
+import AudioPlayer from "./components/audioPlayer"
+import ConfirmForm from "./components/confirmForm"
 
-const din = localFont({ src: "./../public/din-alternate-bold.woff2" })
 export const circular = localFont({ src: "./../public/circular.woff2" })
 
 export default function Home() {

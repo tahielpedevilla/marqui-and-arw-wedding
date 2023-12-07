@@ -1,8 +1,8 @@
 import localFont from "next/font/local"
-import Navbar from "./navbar"
+import Navbar from "./components/navbar"
 
 import "./globals.css"
-import SmoothScroll from "./smoothScroll"
+import SmoothScroll from "./components/smoothScroll"
 
 const cyrene = localFont({ src: "./../public/cyrene-regular.woff2" })
 

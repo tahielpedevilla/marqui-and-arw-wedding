@@ -39,24 +39,14 @@ function SwiperNavigationPrev() {
 			onClick={() => swiper.slidePrev()}
 		>
 			<svg
-				width="32"
-				height="12"
-				viewBox="0 0 32 12"
-				fill="none"
 				xmlns="http://www.w3.org/2000/svg"
+				fill="none"
+				viewBox="0 0 24 24"
+				strokeWidth={1.5}
+				stroke="#778768"
+				className="w-7 h-7"
 			>
-				<path
-					d="M6.62402 10.7471L2.00002 6.12307L6.62402 1.50007"
-					stroke="#778768"
-					strokeWidth="1.2"
-					strokeLinecap="round"
-				/>
-				<path
-					d="M2.00049 6.12353L30.0005 6.12354"
-					stroke="#778768"
-					strokeWidth="1.2"
-					strokeLinecap="round"
-				/>
+				<path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
 			</svg>
 		</button>
 	)
@@ -70,19 +60,14 @@ function SwiperNavigationNext() {
 			onClick={() => swiper.slideNext()}
 		>
 			<svg
-				width="30"
-				height="12"
-				viewBox="0 0 30 12"
-				fill="none"
 				xmlns="http://www.w3.org/2000/svg"
+				fill="none"
+				viewBox="0 0 24 24"
+				strokeWidth={1.5}
+				stroke="#778768"
+				className="w-7 h-7"
 			>
-				<path
-					d="M24.3765 1.5L29.0005 6.124L24.3765 10.747"
-					stroke="#778768"
-					strokeWidth="1.2"
-					strokeLinecap="round"
-				/>
-				<path d="M29 6.12354H1" stroke="#778768" strokeWidth="1.2" strokeLinecap="round" />
+				<path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
 			</svg>
 		</button>
 	)

@@ -1,25 +1,20 @@
 import { useEffect, useRef, useState } from "react"
-import { circular } from "./page"
+import { circular } from "../page"
+import { useLenis } from "@studio-freight/react-lenis"
 
 const AudioPlayer = () => {
 	const musicRef = useRef(null)
+	const lenis = useLenis()
 
 	const [showMusicDialog, setShowMusicDialog] = useState(true)
 	const [isPlaying, setIsPlaying] = useState(false)
-
-	useEffect(() => {
-		document.body.style.overflow = showMusicDialog ? "hidden" : "auto"
-
-		return () => {
-			document.body.style.overflow = "auto"
-		}
-	}, [showMusicDialog])
 
 	const togglePlay = () => {
 		if (musicRef.current) {
 			if (isPlaying) {
 				musicRef.current.pause()
 				setIsPlaying(false)
+				lenis.current?.stop();
 			} else {
 				musicRef.current.play()
 				setIsPlaying(true)
