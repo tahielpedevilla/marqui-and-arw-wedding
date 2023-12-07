@@ -3,7 +3,6 @@
 import localFont from "next/font/local"
 import Image from "next/image"
 import { useEffect } from "react"
-import Lenis from "@studio-freight/lenis"
 import CountdownTimer from "./countdown"
 import Carousel from "./carousel"
 import AudioPlayer from "./audioPlayer"
@@ -13,22 +12,12 @@ const din = localFont({ src: "./../public/din-alternate-bold.woff2" })
 export const circular = localFont({ src: "./../public/circular.woff2" })
 
 export default function Home() {
-	useEffect(() => {
-		const lenis = new Lenis()
-
-		function raf(time) {
-			lenis.raf(time)
-			requestAnimationFrame(raf)
-		}
-
-		requestAnimationFrame(raf)
-	}, [])
-
-	const weddingDate = "2024-02-24T18:00:00"
-
 	return (
 		<main className="overflow-x-hidden">
-			<section className="h-screen justify-center flex-col items-center flex relative z-10">
+			<section
+				id="inicio"
+				className="h-screen justify-center flex-col items-center flex relative z-10"
+			>
 				<AudioPlayer />
 				<h1 className="relative z-30 text-[14.0972222222vw]">Marqui & Arw</h1>
 				<svg
@@ -120,8 +109,11 @@ export default function Home() {
 					/>
 				</div>
 			</section>
-			<CountdownTimer targetDate={weddingDate} />
-			<section className="h-full justify-center items-center flex relative flex-col py-32">
+			<CountdownTimer />
+			<section
+				id="nosotros"
+				className="h-full justify-center items-center flex relative flex-col py-32"
+			>
 				<h2 className="text-6xl">Nosotros</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg mt-8`}>
 					Marqui, apasionado del fútbol, el café y las charlas largas. Fan de Arw y extremadamente
@@ -146,7 +138,10 @@ export default function Home() {
 				</p>
 				<Carousel />
 			</section>
-			<section className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32">
+			<section
+				id="regalos"
+				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32"
+			>
 				<Image src="/gifts.svg" width="115" height="68" alt="gifts" />
 				<h2 className="text-6xl mt-8">Regalos</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2 mt-8`}>
@@ -169,7 +164,10 @@ export default function Home() {
 					</li>
 				</ul>
 			</section>
-			<section className="h-full justify-center items-center flex relative flex-col py-32">
+			<section
+				id="confirmar"
+				className="h-full justify-center items-center flex relative flex-col py-32"
+			>
 				<div className="flex items-center justify-between absolute z-10 w-full top-0 h-full">
 					<div className="aspect-[3/4] w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f3e7c3] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
 						<Image src="/ma-2.jpg" priority alt="marcos & arw" width="3456" height="5184" />
@@ -210,7 +208,10 @@ export default function Home() {
 				</div>
 				<ConfirmForm />
 			</section>
-			<section className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32">
+			<section
+				id="proximos-pasos"
+				className="bg-[#38343a] h-full justify-center items-center flex relative flex-col py-32"
+			>
 				<h2 className="text-6xl mt-8">Próximos pasos</h2>
 				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
 					Como saben, Arw está viviendo en España ya hace 1 año y ambos entendemos que Dios no llama

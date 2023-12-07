@@ -3,24 +3,44 @@
 @tailwind utilities;
 
 html {
-  text-rendering: geometricprecision;
-  -webkit-text-size-adjust: 100%;
-  -webkit-font-smoothing: antialiased;
-  -webkit-font-smoothing: subpixel-antialiased;
-  -moz-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+	text-rendering: geometricprecision;
+	-webkit-text-size-adjust: 100%;
+	-webkit-font-smoothing: antialiased;
+	-webkit-font-smoothing: subpixel-antialiased;
+	-moz-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background-color: #778768;
-  color: #f3e7c3;
+	background-color: #778768;
+	color: #f3e7c3;
 }
 
 *::-webkit-scrollbar,
 *::-webkit-scrollbar {
-  display: none
+	display: none;
 }
 
-input.radio-confirm[type="radio"]:checked + span {
-  display: block;
+html.lenis {
+	height: auto;
+}
+
+.lenis.lenis-smooth {
+	scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+	overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+	overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+	pointer-events: none;
+}
+
+input.radio-confirm[type="radio"]:checked+span {
+	display: block;
 }

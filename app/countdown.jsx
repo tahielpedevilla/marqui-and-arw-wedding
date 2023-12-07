@@ -2,8 +2,10 @@
 
 import { useState, useEffect } from "react"
 
-const calculateTimeLeft = (targetDate) => {
-	const difference = new Date(targetDate) - new Date()
+const weddingDate = "2024-02-24T18:00:00"
+
+const calculateTimeLeft = () => {
+	const difference = new Date(weddingDate) - new Date()
 
 	if (difference > 0) {
 		const days = Math.floor(difference / (1000 * 60 * 60 * 24))

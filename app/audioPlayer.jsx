@@ -1,4 +1,4 @@
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { circular } from "./page"
 
 const AudioPlayer = () => {
@@ -6,6 +6,14 @@ const AudioPlayer = () => {
 
 	const [showMusicDialog, setShowMusicDialog] = useState(true)
 	const [isPlaying, setIsPlaying] = useState(false)
+
+	useEffect(() => {
+		document.body.style.overflow = showMusicDialog ? "hidden" : "auto"
+
+		return () => {
+			document.body.style.overflow = "auto"
+		}
+	}, [showMusicDialog])
 
 	const togglePlay = () => {
 		if (musicRef.current) {
@@ -31,7 +39,7 @@ const AudioPlayer = () => {
 		<>
 			{showMusicDialog && (
 				<div
-					className={`${circular.className} fixed inset-0 flex items-center justify-center z-50`}
+					className={`${circular.className} fixed inset-0 flex items-center justify-center z-[9999]`}
 				>
 					<div className="bg-[#38343a] rounded-md shadow-lg py-8 px-6 text-center">
 						<p>¿Querés ver la invitación mientras escuchas una canción?</p>
