@@ -8,7 +8,17 @@ const cyrene = localFont({ src: "./../public/cyrene-regular.woff2" })
 
 export const metadata = {
 	title: "Marqui & Arw",
-	description: "Reserva tu lugar y descubre más sobre nuestra historia de amor",
+	description: "Reservá tu lugar y descubrí más sobre nuestra historia de amor",
+	openGraph: {
+		images: "/og-image.png",
+	},
+	twitter: {
+		card: "summary_large_image",
+		title: "Marqui & Arw",
+		description: "Reservá tu lugar y descubrí más sobre nuestra historia de amor",
+		creator: "",
+		images: ["https://marqui-arw-boda.vercel.app/og-image.png"],
+	},
 }
 
 export default function RootLayout({ children }) {
