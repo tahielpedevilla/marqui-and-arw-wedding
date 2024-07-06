@@ -2,17 +2,39 @@
 
 import { useEffect, useRef, useState } from "react"
 import { gsap } from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { useLenis } from "@studio-freight/react-lenis"
 import { circular } from "../page"
 import AudioPlayer from "./audioPlayer"
+
+gsap.registerPlugin(ScrollTrigger)
 
 export default function Navbar() {
 	const lenis = useLenis()
 	const [isOpen, setIsOpen] = useState(false)
 	const toggleMenu = () => setIsOpen(!isOpen)
 	const menuButton = useRef(null)
+	const [activeSection, setActiveSection] = useState("inicio")
 
 	useEffect(() => {
+		const sections = [
+			"inicio",
+			"nosotros",
+			"regalos",
+			"confirmar",
+			"proximos-pasos",
+		]
+
+		sections.forEach((section) => {
+			ScrollTrigger.create({
+				trigger: `#${section}`,
+				start: "top center",
+				end: "bottom center",
+				onEnter: () => setActiveSection(section),
+				onEnterBack: () => setActiveSection(section),
+			})
+		})
+
 		const tl = gsap.timeline()
 
 		gsap.fromTo(
@@ -47,7 +69,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
 								href="#inicio"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out ${
+									activeSection === "inicio"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Inicio
 							</a>
@@ -56,7 +82,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#nosotros")}
 								href="#nosotros"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out ${
+									activeSection === "nosotros"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Nosotros
 							</a>
@@ -65,7 +95,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#regalos")}
 								href="#regalos"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out ${
+									activeSection === "regalos"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Regalos
 							</a>
@@ -74,7 +108,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#confirmar")}
 								href="#confirmar"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out ${
+									activeSection === "confirmar"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Confirmar
 							</a>
@@ -83,7 +121,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#proximos-pasos")}
 								href="#proximos-pasos"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block rounded-lg transition-colors duration-150 ease-out ${
+									activeSection === "proximos-pasos"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Próximos Pasos
 							</a>
@@ -96,7 +138,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#inicio")}
 								href="#inicio"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none block text-center rounded-lg text-sm transition-colors duration-150 ease-out ${
+									activeSection === "inicio"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Inicio
 							</a>
@@ -105,7 +151,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#nosotros")}
 								href="#nosotros"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none block text-center rounded-lg text-sm transition-colors duration-150 ease-out ${
+									activeSection === "nosotros"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Nosotros
 							</a>
@@ -114,7 +164,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#regalos")}
 								href="#regalos"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none block text-center rounded-lg text-sm transition-colors duration-150 ease-out ${
+									activeSection === "regalos"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Regalos
 							</a>
@@ -123,7 +177,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#confirmar")}
 								href="#confirmar"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none block text-center rounded-lg text-sm transition-colors duration-150 ease-out ${
+									activeSection === "confirmar"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Confirmar
 							</a>
@@ -132,7 +190,11 @@ export default function Navbar() {
 							<a
 								onClick={() => lenis.scrollTo("#proximos-pasos")}
 								href="#proximos-pasos"
-								className="w-full px-4 py-2 text-[#f6eed5] select-none hover:bg-[#f6eed5] hover:text-[#262d1f] block text-center rounded-lg text-sm transition-colors duration-150 ease-out"
+								className={`w-full px-4 py-2 select-none block text-center rounded-lg text-sm transition-colors duration-150 ease-out ${
+									activeSection === "proximos-pasos"
+										? "bg-[#f6eed5] text-[#262d1f]"
+										: "text-[#f6eed5]"
+								}`}
 							>
 								Próximos Pasos
 							</a>

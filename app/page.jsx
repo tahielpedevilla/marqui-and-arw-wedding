@@ -26,7 +26,7 @@ export default function Home() {
 				</h1>
 				<HeroOutline />
 			</section>
-			<CountdownTimer />
+			<CountdownTimer targetDate="2024-02-24T18:00:00" />
 			<section
 				id="nosotros"
 				className="h-full justify-center items-center flex relative flex-col py-32"
