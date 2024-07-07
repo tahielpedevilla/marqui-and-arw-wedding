@@ -22,7 +22,10 @@ export default function Home() {
 					<span className="whitespace-nowrap overflow-hidden lg:whitespace-normal lg:overflow-visible">
 						Marqui
 					</span>
-					<span className="whitespace-normal lg:whitespace-normal lg:overflow-visible"> & Arw</span>
+					<span className="whitespace-normal lg:whitespace-normal lg:overflow-visible">
+						{" "}
+						& Arw
+					</span>
 				</h1>
 				<HeroOutline />
 			</section>
@@ -33,26 +36,38 @@ export default function Home() {
 			>
 				<div className="px-6 lg:px-0">
 					<h2 className="text-4xl text-center lg:text-6xl">Nosotros</h2>
-					<p className={`${circular.className} max-w-prose text-center text-lg mt-8`}>
-						Marqui, apasionado del fútbol, el café y las charlas largas. Fan de Arw y extremadamente
-						pensador.
+					<p
+						className={`${circular.className} max-w-prose text-center text-lg mt-8`}
+					>
+						Marqui, apasionado del fútbol, el café y las charlas largas. Fan de
+						Arw y extremadamente pensador.
 					</p>
-					<p className={`${circular.className} max-w-prose text-center text-lg`}>
-						Arw, obsesiva de planear proyectos y fan de la creación de contenido. Enamorada de
-						Marqui y extremadamente influyente.
+					<p
+						className={`${circular.className} max-w-prose text-center text-lg`}
+					>
+						Arw, obsesiva de planear proyectos y fan de la creación de
+						contenido. Enamorada de Marqui y extremadamente influyente.
 					</p>
-					<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-						Somos dos pibes que, después de trabajar muchos años juntos en la iglesia y servir en
-						las mismas áreas, nos enamoramos (a decir verdad, él se enamoró primero).
+					<p
+						className={`${circular.className} max-w-prose text-center text-lg py-2`}
+					>
+						Somos dos pibes que, después de trabajar muchos años juntos en la
+						iglesia y servir en las mismas áreas, nos enamoramos (a decir
+						verdad, él se enamoró primero).
 					</p>
-					<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-						El 2 de marzo de 2020, Marqui me regaló una carta donde expresaba todo lo que sentía por
-						mí, y aunque no quería saber nada con él, casi 4 años después estamos aquí por vivir el
-						día más importante de nuestras vidas.
+					<p
+						className={`${circular.className} max-w-prose text-center text-lg py-2`}
+					>
+						El 2 de marzo de 2020, Marqui me regaló una carta donde expresaba
+						todo lo que sentía por mí, y aunque no quería saber nada con él,
+						casi 4 años después estamos aquí por vivir el día más importante de
+						nuestras vidas.
 					</p>
-					<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-						Ambos somos visionarios, nos gusta vivir desafíos y, sobre todo, cumplir lo que Dios nos
-						pide.
+					<p
+						className={`${circular.className} max-w-prose text-center text-lg py-2`}
+					>
+						Ambos somos visionarios, nos gusta vivir desafíos y, sobre todo,
+						cumplir lo que Dios nos pide.
 					</p>
 				</div>
 				<Carousel />
@@ -63,18 +78,23 @@ export default function Home() {
 			>
 				<Image src="/gifts.svg" width="115" height="68" alt="gifts" />
 				<h2 className="text-6xl mt-8">Regalos</h2>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2 mt-8`}>
+				<p
+					className={`${circular.className} max-w-prose text-center text-lg py-2 mt-8`}
+				>
 					¡Amigos!
 					<br />
-					Como ya han leído, no podemos recibir regalos físicos porque nos mudamos de país pero si
-					podemos recibir regalo financiero.
+					Como ya han leído, no podemos recibir regalos físicos porque nos
+					mudamos de país pero si podemos recibir regalo financiero.
 					<br />
 					Te dejamos las opciones:
 				</p>
-				<ul className={`${circular.className} max-w-prose text-center text-lg py-2`}>
+				<ul
+					className={`${circular.className} max-w-prose text-center text-lg py-2`}
+				>
 					<li>
 						<p>
-							<b>Dolares o euros en efectivo:</b> el día de la boda habrá una urna.
+							<b>Dolares o euros en efectivo:</b> el día de la boda habrá una
+							urna.
 						</p>
 					</li>
 					<li>
@@ -95,17 +115,31 @@ export default function Home() {
 			>
 				<div className="lg:flex items-center justify-between absolute z-10 w-full top-0 h-full hidden">
 					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f6eed5] rotate-[14deg] translate-x-[-5.5555555556vw] translate-y-[2.5vw]">
-						<Image src="/ma-8.jpg" priority alt="marcos & arw" width="3456" height="5184" />
+						<Image
+							src="/ma-8.jpg"
+							priority
+							alt="marcos & arw"
+							width="3456"
+							height="5184"
+						/>
 					</div>
 					<div className="aspect-[3/4] w-[43.2vw] lg:w-[22.7083333333vw] left-40 pointer-events-none p-[6px] bg-[#f6eed5] rotate-[-7deg] translate-x-[4.8611111111vw] translate-y-[-4.9166666667vw]">
-						<Image src="/ma-5.jpg" alt="marcos & arw" width="3456" height="5184" />
+						<Image
+							src="/ma-5.jpg"
+							alt="marcos & arw"
+							width="3456"
+							height="5184"
+						/>
 					</div>
 				</div>
 				<div className="text-center">
-					<h2 className="text-4xl text-center lg:text-6xl">Confirma tu lugar</h2>
+					<h2 className="text-4xl text-center lg:text-6xl">
+						Confirma tu lugar
+					</h2>
 
 					<p className={`${circular.className} max-w-prose text-lg py-2`}>
-						Queremos invitarte a compartir con nosotros el día más importante de nuestras vidas.
+						Queremos invitarte a compartir con nosotros el día más importante de
+						nuestras vidas.
 					</p>
 
 					<p className={`${circular.className} max-w-prose text-lg py-2`}>
@@ -120,8 +154,8 @@ export default function Home() {
 
 						<p className={`${circular.className} max-w-prose text-lg py-2`}>
 							<strong>Entrada:</strong> Bondiola a cerveza <br />
-							<strong>Plato principal:</strong> Pechuga de pollo rellena de jamón y queso con salsa
-							y papás noisette <br />
+							<strong>Plato principal:</strong> Pechuga de pollo rellena de
+							jamón y queso con salsa y papás noisette <br />
 							<strong>Bebida:</strong> Vino, gaseosas o agua
 						</p>
 
@@ -137,23 +171,45 @@ export default function Home() {
 				id="proximos-pasos"
 				className="bg-[#262d1f] h-full justify-center items-center flex relative flex-col py-32 px-6 lg:px-0"
 			>
-				<h2 className="text-4xl text-center lg:text-6xl mt-8">Próximos pasos</h2>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Como saben, Arw está viviendo en España ya hace 1 año y ambos entendemos que Dios nos
-					llama a echar raíces en esa tierra.
+				<h2 className="text-4xl text-center lg:text-6xl mt-8">
+					Próximos pasos
+				</h2>
+				<p
+					className={`${circular.className} max-w-prose text-center text-lg py-2`}
+				>
+					Como saben, Arw está viviendo en España ya hace 1 año y ambos
+					entendemos que Dios nos llama a echar raíces en esa tierra.
 				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Es por eso que el 4 de marzo nos vamos a nuestra luna de miel y desde allí volamos directo
-					a España, donde comenzaremos nuestra vida como casados.
+				<p
+					className={`${circular.className} max-w-prose text-center text-lg py-2`}
+				>
+					Es por eso que el 4 de marzo nos vamos a nuestra luna de miel y desde
+					allí volamos directo a España, donde comenzaremos nuestra vida como
+					casados.
 				</p>
-				<p className={`${circular.className} max-w-prose text-center text-lg py-2`}>
-					Para los que no sepan, estaremos enviando noticias y actualizaciones mensuales sobre
-					nuestra vida como recién casados en España. Si te gustaría recibir nuestros reportes podes
-					suscribirte acá.
+				<p
+					className={`${circular.className} max-w-prose text-center text-lg py-2`}
+				>
+					Para los que no sepan, estaremos enviando noticias y actualizaciones
+					mensuales sobre nuestra vida como recién casados en España. Si te
+					gustaría recibir nuestros reportes podes suscribirte acá.
 				</p>
 				<h3 className="text-center text-4xl mt-4">¡Suscribite acá!</h3>
 				<ProximosPasosForm />
 			</section>
+			<footer className="bg-[#262d1f] py-6 px-6 flex justify-end items-center">
+				<p className={`${circular.className} text-center`}>
+					Desarrollado por{" "}
+					<a
+						href="https://www.tahielpedevilla.com"
+						target="_blank"
+						rel="noopener noreferrer"
+						className="font-semibold hover:text-[#e5d9b3] transition-colors duration-300"
+					>
+						Tahiel Pedevilla
+					</a>
+				</p>
+			</footer>
 		</main>
 	)
 }
